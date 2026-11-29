@@ -1,0 +1,13 @@
+{
+  "name": "personalized-travel-itinerary-planner-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personalized Travel Itinerary Planner root workspace",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview",
+    "start": "npm --prefix frontend run dev",
+    "backend": "cd backend && python run.py"
+  }
+}
